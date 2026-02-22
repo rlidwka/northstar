@@ -1,0 +1,24 @@
+[package]
+name = "northstar"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85.0"
+publish = false
+
+[[bin]]
+name = "northstar"
+path = "src/cli/main.rs"
+
+[dependencies]
+colorous = "1.0.16"
+glam = "0.32.0"
+grid = "1.0.0"
+macroquad = "0.4.14"
+noise = "0.9.0"
+ordered-float = "5.1.0"
+pathfinding = "4.14.0"
+petgraph = "0.8.3"
+tracing-subscriber = { version = "0.3.22", features = ["env-filter"] }
+
+[profile.release]
+debug = true
